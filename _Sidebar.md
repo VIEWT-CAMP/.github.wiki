@@ -1,4 +1,4 @@
-## 👥 화상 면접스터디 서비스 뷰트캠프
+## 👨‍👩‍👦‍👦 Team VIEWTCAMP
 
 ### 0️⃣ 뷰트캠프
 - [서비스 소개](https://github.com/VIEWT-CAMP/.github/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B7%B0%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%86%8C%EA%B0%9C)
