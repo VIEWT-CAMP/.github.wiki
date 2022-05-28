@@ -1,7 +1,7 @@
 ## 🏆 뷰트캠프
 
-### 0️⃣ 서비스 소개
-- [서비스 뷰트캠프](https://github.com/VIEWT-CAMP/.github/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B7%B0%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%86%8C%EA%B0%9C)
+### 0️⃣ 화상면접 스터디 서비스 뷰트캠프
+- [서비스 소개](https://github.com/VIEWT-CAMP/.github/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B7%B0%ED%8A%B8%EC%BA%A0%ED%94%84-%EC%86%8C%EA%B0%9C)
 
 ### 1️⃣ 주요기능
 - [주요기능 소개](https://github.com/VIEWT-CAMP/.github/wiki/%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
